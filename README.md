@@ -21,8 +21,6 @@ Por causa disso, a **acurácia engana**: um modelo ingênuo que classifica todas
 
 ## 3. Comparação entre Modelos
 
-> Preencha os valores abaixo após executar o notebook no Google Colab (`Runtime -> Run all`).
-
 | Modelo | Precisão (Fraude) | Recall (Fraude) | F1-Score (Fraude) | PR-AUC |
 | :--- | :---: | :---: | :---: | :---: |
 | Regressão Logística (Baseline) | 0.8312 | 0.6531 | 0.7314 | 0.7386 |
